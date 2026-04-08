@@ -1,0 +1,427 @@
+--- 取得日時: 2026-04-07 ---
+タイトル: AI の集約が知識に与える影響
+URL: https://arxiv.org/abs/2604.04906v1
+--------------------
+タイトル: ClickAIXR: 拡張現実における現実世界のオブジェクトとのオンデバイスのマルチモーダル視覚言語インタラクション
+URL: https://arxiv.org/abs/2604.04905v1
+--------------------
+タイトル: FileGram: ファイル システムの動作トレースにおけるグラウンディング エージェントのパーソナライゼーション
+URL: https://arxiv.org/abs/2604.04901v1
+--------------------
+タイトル: QED-Nano: 難しい定理を証明するために小さなモデルを教える
+URL: https://arxiv.org/abs/2604.04898v1
+--------------------
+タイトル: 学習、可能性、保持: 適応型 AI 対応医療機器を評価するためのアプローチ
+URL: https://arxiv.org/abs/2604.04878v1
+--------------------
+
+--- 取得日時: 2026-04-07 ---
+タイトル: 高速無線バースト分散測定 - タイミング相互相関: バイアス自己校正と原始非ガウス制約
+URL: https://arxiv.org/abs/2604.04897v1
+--------------------
+タイトル: 電弱スケールと$Z_4$対称性に近い軽いニュートリノ、暗黒物質、レプトジェネシス
+URL: https://arxiv.org/abs/2604.04886v1
+--------------------
+タイトル: ザマンシン衝突イベント: 地球とその先の環境反応と生物学的つながりへの潜在的な影響
+URL: https://arxiv.org/abs/2604.04884v1
+--------------------
+タイトル: ビッグバン元素合成による統一シナリオの探求
+URL: https://arxiv.org/abs/2604.04870v1
+--------------------
+タイトル: DESI DR2 と ACT DR6 を使用した、運動学的なスニャエフ・ゼルドビッチ効果による DESI トレーサーの銀河速度パワー スペクトルの測定
+URL: https://arxiv.org/abs/2604.04867v1
+--------------------
+
+--- 取得日時: 2026-04-07 ---
+タイトル: 毛細管現象による球内の最小表面のトポロジー
+URL: https://arxiv.org/abs/2604.04928v1
+--------------------
+タイトル: 一様有界コチェーン拡張と一様ポアンカレ不等式
+URL: https://arxiv.org/abs/2604.04927v1
+--------------------
+タイトル: 信号時論理による強化学習の層化
+URL: https://arxiv.org/abs/2604.04923v1
+--------------------
+タイトル: 無限二面体群上の象のランダムウォーク $\mathbb{Z}_2 * \mathbb{Z}_2$
+URL: https://arxiv.org/abs/2604.04922v1
+--------------------
+タイトル: PDE の PINN 制約付き最適制御問題: 直接法と間接法
+URL: https://arxiv.org/abs/2604.04920v1
+--------------------
+
+■ カテゴリ: ai (取得日時: 2026-04-d 09:39)
+・AI の集約が知識に与える影響
+  https://arxiv.org/abs/2604.04906v1
+・ClickAIXR: 拡張現実における現実世界のオブジェクトとのオンデバイスのマルチモーダル視覚言語インタラクション
+  https://arxiv.org/abs/2604.04905v1
+・FileGram: ファイル システムの動作トレースにおけるグラウンディング エージェントのパーソナライゼーション
+  https://arxiv.org/abs/2604.04901v1
+
+■ カテゴリ: astro-ph (取得日時: 2026-04-d 09:39)
+・高速無線バースト分散測定 - タイミング相互相関: バイアス自己校正と原始非ガウス制約
+  https://arxiv.org/abs/2604.04897v1
+・電弱スケールと$Z_4$対称性に近い軽いニュートリノ、暗黒物質、レプトジェネシス
+  https://arxiv.org/abs/2604.04886v1
+・ザマンシン衝突イベント: 地球とその先の環境反応と生物学的つながりへの潜在的な影響
+  https://arxiv.org/abs/2604.04884v1
+
+■ カテゴリ: math (取得日時: 2026-04-d 09:39)
+・毛細管現象による球内の最小表面のトポロジー
+  https://arxiv.org/abs/2604.04928v1
+・一様有界コチェーン拡張と一様ポアンカレ不等式
+  https://arxiv.org/abs/2604.04927v1
+・信号時論理による強化学習の層化
+  https://arxiv.org/abs/2604.04923v1
+
+■ カテゴリ: ai (取得日時: 2026-04-d 09:43)
+・AI の集約が知識に与える影響
+ 要約: 人工知能 (AI) は、集約された出力が将来予測のためのトレーニング データになると、社会学習を変化させます。これを研究するために、AI アグリゲーターを導入して DeGroot モデルを拡張します。
+ URL: https://arxiv.org/abs/2604.04906v1
+・ClickAIXR: 拡張現実における現実世界のオブジェクトとのオンデバイスのマルチモーダル視覚言語インタラクション
+ 要約: 拡張現実 (XR) 内のオブジェクトとのマルチモーダルなビジョン言語インタラクションのための新しいオンデバイス フレームワークである ClickAIXR を紹介します。クラウドベースの AI (ChatGPT など) に依存する以前のシステムとは異なります。
+ URL: https://arxiv.org/abs/2604.04905v1
+・FileGram: ファイル システムの動作トレースにおけるグラウンディング エージェントのパーソナライゼーション
+ 要約: ローカル ファイル システム内で動作するコワーキング AI エージェントは、人間と AI の対話におけるパラダイムとして急速に台頭しています。ただし、効果的なパーソナライゼーションは依然として厳しいデータ制約によって制限されています。
+ URL: https://arxiv.org/abs/2604.04901v1
+
+■ カテゴリ: astro-ph (取得日時: 2026-04-d 09:43)
+・高速無線バースト分散測定 - タイミング相互相関: バイアス自己校正と原始非ガウス制約
+ 要約: 高速ラジオ バースト (FRB) は、インフレーション中に生成された非ガウス性に関する化石情報を伝えます。この原始的な信号は、スケールに依存するバイアスが補正される最大スケールで最もアクセスしやすくなります。
+ URL: https://arxiv.org/abs/2604.04897v1
+・電弱スケールと$Z_4$対称性に近い軽いニュートリノ、暗黒物質、レプトジェネシス
+ 要約: タイプ I シーソーシナリオの $Z_4$ 対称性を考慮すると、ニュートリノ発振に基づく $3 σ$ 信頼水準以内で、軽いニュートリノ、混合、および $CP$ 違反位相の質量二乗差を得ることができます...
+ URL: https://arxiv.org/abs/2604.04886v1
+・ザマンシン衝突イベント: 地球とその先の環境反応と生物学的つながりへの潜在的な影響
+ 要約: 少なくとも 1 つの大天体 (直径 > 1.1 km) の超高速クレーター現象が、中期更新世移行期の約 0.8 ～ 0.90 Ma (カザフスタンのザマンシン) に発生しました。削減を目的とした分析...
+ URL: https://arxiv.org/abs/2604.04884v1
+
+■ カテゴリ: math (取得日時: 2026-04-d 09:43)
+・毛細管現象による球内の最小表面のトポロジー
+ 要約: $\mathbb{S}^n$ に埋め込まれた最小および一定の平均曲率曲面と、毛細管超曲面による滑らかな補間によって結合された 1 相自由境界の一般的な構成を示します。 ...
+ URL: https://arxiv.org/abs/2604.04928v1
+・一様有界コチェーン拡張と一様ポアンカレ不等式
+ 要約: この論文では、リプシッツドメインの差分形式に対する新しいグローバル有界コチェーン拡張演算子を構築します。 Hiptmair、Li、Zou の古典的な普遍的な拡張に基づいて、私たちの...
+ URL: https://arxiv.org/abs/2604.04927v1
+・信号時論理による強化学習の層化
+ 要約: この論文では、信号時相論理 (STL) のための層別ベースのセマンティクスを開発します。このセマンティクスでは、各アトミック述語が層化空間内のメンバーシップ テストとして解釈されます。この視点は...
+ URL: https://arxiv.org/abs/2604.04923v1
+
+■ カテゴリ: AI 最新ニュース 2026-04-d 09:49)
+【タイトル】AI の集約が知識に与える影響
+ 【要約(抜粋)】: 人工知能 (AI) は、集約された出力が将来予測のためのトレーニング データになると、社会学習を変化させます。これを研究するために、人口の信念に基づいてトレーニングし、合成されたシグナルをエージェントにフィードバックする AI アグリゲーターを導入することで、DeGroot モデルを拡張します。私たちは学習を定義します...
+ 【URL】: https://arxiv.org/abs/2604.04906v1
+----------------------------------------
+【タイトル】ClickAIXR: 拡張現実における現実世界のオブジェクトとのオンデバイスのマルチモーダル視覚言語インタラクション
+ 【要約(抜粋)】: 拡張現実 (XR) 内のオブジェクトとのマルチモーダルなビジョン言語インタラクションのための新しいオンデバイス フレームワークである ClickAIXR を紹介します。クラウドベースの AI (例: ChatGPT) や視線ベースの選択 (例: GazePointAR) に依存する従来のシステムとは異なり、ClickAIXR はオンデバイスの視覚言語モデル (V...
+ 【URL】: https://arxiv.org/abs/2604.04905v1
+----------------------------------------
+【タイトル】FileGram: ファイル システムの動作トレースにおけるグラウンディング エージェントのパーソナライゼーション
+ 【要約(抜粋)】: ローカル ファイル システム内で動作するコワーキング AI エージェントは、人間と AI の対話におけるパラダイムとして急速に台頭しています。しかし、厳しいプライバシー障壁とマルチモーダルな現実世界の痕跡を共同で収集することの難しさにより、効果的なパーソナライゼーションは依然として厳しいデータ制約によって制限されています。...
+ 【URL】: https://arxiv.org/abs/2604.04901v1
+----------------------------------------
+
+■ カテゴリ: ASTRO-PH 最新ニュース 2026-04-d 09:49)
+【タイトル】高速無線バースト分散測定 - タイミング相互相関: バイアス自己校正と原始非ガウス制約
+ 【要約(抜粋)】: 高速ラジオ バースト (FRB) は、インフレーション中に生成された非ガウス性に関する化石情報を伝えます。この原始信号は、スケール依存のバイアス補正 $\propto f_\mathrm{NL}\,H_0^2/k^2$ が支配的な最大スケールで最もアクセスしやすくなりますが、系統的な効果も最も強くなります。...
+ 【URL】: https://arxiv.org/abs/2604.04897v1
+----------------------------------------
+【タイトル】電弱スケールと$Z_4$対称性に近い軽いニュートリノ、暗黒物質、レプトジェネシス
+ 【要約(抜粋)】: タイプIシーソーシナリオの$Z_4$対称性を考慮すると、ニュートリノ振動データに基づいて、$3σ$信頼水準以内で軽ニュートリノ、混合および$CP$違反位相の質量二乗差を得ることができます。これは、許可された Yukawa co の 3 つの独立した複素パラメータだけで可能です。...
+ 【URL】: https://arxiv.org/abs/2604.04886v1
+----------------------------------------
+【タイトル】ザマンシン衝突イベント: 地球とその先の環境反応と生物学的つながりへの潜在的な影響
+ 【要約(抜粋)】: 少なくとも 1 つの大天体 (直径 > 1.1 km) の超高速クレーター現象が、中期更新世移行期の約 0.8 ～ 0.90 Ma (カザフスタンのザマンシン) に発生しました。高解像度の地形解析を使用して、ザマンシン構造の寸法の不確実性を低減するように設計された解析...
+ 【URL】: https://arxiv.org/abs/2604.04884v1
+----------------------------------------
+
+■ カテゴリ: MATH 最新ニュース 2026-04-d 09:49)
+【タイトル】毛細管現象による球内の最小表面のトポロジー
+ 【要約(抜粋)】: $\mathbb{S}^n$ に埋め込まれた最小および一定の平均曲率曲面と、毛細管超曲面による滑らかな補間によって結合された 1 相自由境界の一般的な構成を示します。このフレームワークは、既知のファミリをすべて復元し、豊かな表現力を持つ球内に新しい最小サーフェスを生成します。...
+ 【URL】: https://arxiv.org/abs/2604.04928v1
+----------------------------------------
+【タイトル】一様有界コチェーン拡張と一様ポアンカレ不等式
+ 【要約(抜粋)】: この論文では、リプシッツドメインの差分形式に対する新しいグローバル有界コチェーン拡張演算子を構築します。 Hiptmair、Li、Zou の古典的な普遍的拡張に基づいて構築された私たちの構築は、自然な $HΛ^k(Ω)$ se の外微分による大域的可換性を復元します。...
+ 【URL】: https://arxiv.org/abs/2604.04927v1
+----------------------------------------
+【タイトル】信号時論理による強化学習の層化
+ 【要約(抜粋)】: この論文では、信号時相論理 (STL) のための層別ベースのセマンティクスを開発します。このセマンティクスでは、各アトミック述語が層化空間内のメンバーシップ テストとして解釈されます。この視点は、層化理論と STL の間の新しい対応原理を明らかにし、ほとんどの STL が...
+ 【URL】: https://arxiv.org/abs/2604.04923v1
+----------------------------------------
+
+============================================================
+ 🌟 論文一括取得レポート (2026-04-07 09:53)
+============================================================
+
+📂 CATEGORY: AI
+【題名】AI の集約が知識に与える影響
+【要約】人工知能 (AI) は、集約された出力が将来予測のためのトレーニング データになると、社会学習を変化させます。これを研究するために、人口の信念に基づいてトレーニングし、合成されたシグナルをエージェントにフィードバックする AI アグリゲーターを導入することで、DeGroot モデルを拡張します。私たちは学習を定義します...
+【URL 】https://arxiv.org/abs/2604.04906v1
+----------------------------------------
+【題名】ClickAIXR: 拡張現実における現実世界のオブジェクトとのオンデバイスのマルチモーダル視覚言語インタラクション
+【要約】拡張現実 (XR) 内のオブジェクトとのマルチモーダルなビジョン言語インタラクションのための新しいオンデバイス フレームワークである ClickAIXR を紹介します。クラウドベースの AI (例: ChatGPT) や視線ベースの選択 (例: GazePointAR) に依存する従来のシステムとは異なり、ClickAIXR はオンデバイスの視覚言語モデル (V...
+【URL 】https://arxiv.org/abs/2604.04905v1
+----------------------------------------
+【題名】FileGram: ファイル システムの動作トレースにおけるグラウンディング エージェントのパーソナライゼーション
+【要約】ローカル ファイル システム内で動作するコワーキング AI エージェントは、人間と AI の対話におけるパラダイムとして急速に台頭しています。しかし、厳しいプライバシー障壁とマルチモーダルな現実世界の痕跡を共同で収集することの難しさにより、効果的なパーソナライゼーションは依然として厳しいデータ制約によって制限されています。...
+【URL 】https://arxiv.org/abs/2604.04901v1
+----------------------------------------
+
+📂 CATEGORY: ASTRO-PH
+【題名】高速無線バースト分散測定 - タイミング相互相関: バイアス自己校正と原始非ガウス制約
+【要約】高速ラジオ バースト (FRB) は、インフレーション中に生成された非ガウス性に関する化石情報を伝えます。この原始信号は、スケール依存のバイアス補正 $\propto f_\mathrm{NL}\,H_0^2/k^2$ が支配的な最大スケールで最もアクセスしやすくなりますが、系統的な効果も最も強くなります。...
+【URL 】https://arxiv.org/abs/2604.04897v1
+----------------------------------------
+【題名】電弱スケールと$Z_4$対称性に近い軽いニュートリノ、暗黒物質、レプトジェネシス
+【要約】タイプIシーソーシナリオの$Z_4$対称性を考慮すると、ニュートリノ振動データに基づいて、$3σ$信頼水準以内で軽ニュートリノ、混合および$CP$違反位相の質量二乗差を得ることができます。これは、許可された Yukawa co の 3 つの独立した複素パラメータだけで可能です。...
+【URL 】https://arxiv.org/abs/2604.04886v1
+----------------------------------------
+【題名】ザマンシン衝突イベント: 地球とその先の環境反応と生物学的つながりへの潜在的な影響
+【要約】少なくとも 1 つの大天体 (直径 > 1.1 km) の超高速クレーター現象が、中期更新世移行期の約 0.8 ～ 0.90 Ma (カザフスタンのザマンシン) に発生しました。高解像度の地形解析を使用して、ザマンシン構造の寸法の不確実性を低減するように設計された解析...
+【URL 】https://arxiv.org/abs/2604.04884v1
+----------------------------------------
+
+📂 CATEGORY: MATH
+【題名】毛細管現象による球内の最小表面のトポロジー
+【要約】$\mathbb{S}^n$ に埋め込まれた最小および一定の平均曲率曲面と、毛細管超曲面による滑らかな補間によって結合された 1 相自由境界の一般的な構成を示します。このフレームワークは、既知のファミリをすべて復元し、豊かな表現力を持つ球内に新しい最小サーフェスを生成します。...
+【URL 】https://arxiv.org/abs/2604.04928v1
+----------------------------------------
+【題名】一様有界コチェーン拡張と一様ポアンカレ不等式
+【要約】この論文では、リプシッツドメインの差分形式に対する新しいグローバル有界コチェーン拡張演算子を構築します。 Hiptmair、Li、Zou の古典的な普遍的拡張に基づいて構築された私たちの構築は、自然な $HΛ^k(Ω)$ se の外微分による大域的可換性を復元します。...
+【URL 】https://arxiv.org/abs/2604.04927v1
+----------------------------------------
+【題名】信号時論理による強化学習の層化
+【要約】この論文では、信号時相論理 (STL) のための層別ベースのセマンティクスを開発します。このセマンティクスでは、各アトミック述語が層化空間内のメンバーシップ テストとして解釈されます。この視点は、層化理論と STL の間の新しい対応原理を明らかにし、ほとんどの STL が...
+【URL 】https://arxiv.org/abs/2604.04923v1
+----------------------------------------
+
+============================================================
+ ✨ Gemini AI 論文レポート (2026-04-07 10:49)
+============================================================
+
+📂 CATEGORY: AI
+AI要約エラー: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04906v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04905v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04901v1
+----------------------------------------
+
+📂 CATEGORY: ASTRO-PH
+
+📂 CATEGORY: MATH
+
+============================================================
+ ✨ Gemini AI 論文レポート (2026-04-07 10:51)
+============================================================
+
+📂 CATEGORY: AI
+
+📂 CATEGORY: ASTRO-PH
+
+📂 CATEGORY: MATH
+AI要約エラー: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04928v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04927v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04923v1
+----------------------------------------
+
+============================================================
+ ✨ Gemini AI 論文レポート (2026-04-07 10:54)
+============================================================
+
+📂 CATEGORY: AI
+AI要約エラー: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04906v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04905v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04901v1
+----------------------------------------
+
+📂 CATEGORY: ASTRO-PH
+AI要約エラー: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04897v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04886v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04884v1
+----------------------------------------
+
+📂 CATEGORY: MATH
+AI要約エラー: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04928v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04927v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-1.5-flash-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04923v1
+----------------------------------------
+
+============================================================
+ ✨ Gemini AI 論文レポート (2026-04-07 10:54)
+============================================================
+
+📂 CATEGORY: AI
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04906v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04905v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04901v1
+----------------------------------------
+
+📂 CATEGORY: ASTRO-PH
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04897v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04886v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04884v1
+----------------------------------------
+
+📂 CATEGORY: MATH
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04928v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04927v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04923v1
+----------------------------------------
+
+============================================================
+ ✨ Gemini AI 論文レポート (2026-04-07 10:56)
+============================================================
+
+📂 CATEGORY: AI
+AI要約エラー: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04906v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04905v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04901v1
+----------------------------------------
+
+📂 CATEGORY: ASTRO-PH
+AI要約エラー: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04897v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04886v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04884v1
+----------------------------------------
+
+📂 CATEGORY: MATH
+AI要約エラー: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04928v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04927v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04923v1
+----------------------------------------
+
+============================================================
+ ✨ Gemini AI 論文レポート (2026-04-07 10:57)
+============================================================
+
+📂 CATEGORY: AI
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04906v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04905v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04901v1
+----------------------------------------
+
+📂 CATEGORY: ASTRO-PH
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04897v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04886v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04884v1
+----------------------------------------
+
+📂 CATEGORY: MATH
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04928v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04927v1
+----------------------------------------
+AI要約エラー: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+【URL 】https://arxiv.org/abs/2604.04923v1
+----------------------------------------
+
+============================================================
+ 🌍 翻訳版・論文レポート (2026-04-07 14:19)
+============================================================
+
+📂 CATEGORY: AI
+【題名】AI の集約が知識に与える影響
+【要約】人工知能 (AI) は、集約された出力が将来予測のためのトレーニング データになると、社会学習を変化させます。これを研究するために、人口の信念に基づいてトレーニングし、合成されたシグナルをエージェントにフィードバックする AI アグリゲーターを導入することで、DeGroot モデルを拡張します。私たちは学習を定義します...
+【URL 】https://arxiv.org/abs/2604.04906v1
+----------------------------------------
+【題名】ClickAIXR: 拡張現実における現実世界のオブジェクトとのオンデバイスのマルチモーダル視覚言語インタラクション
+【要約】拡張現実 (XR) 内のオブジェクトとのマルチモーダルなビジョン言語インタラクションのための新しいオンデバイス フレームワークである ClickAIXR を紹介します。クラウドベースの AI (例: ChatGPT) や視線ベースの選択 (例: GazePointAR) に依存する従来のシステムとは異なり、ClickAIXR はオンデバイスの視覚言語モデル (V...
+【URL 】https://arxiv.org/abs/2604.04905v1
+----------------------------------------
+【題名】FileGram: ファイル システムの動作トレースにおけるグラウンディング エージェントのパーソナライゼーション
+【要約】ローカル ファイル システム内で動作するコワーキング AI エージェントは、人間と AI の対話におけるパラダイムとして急速に台頭しています。しかし、厳しいプライバシー障壁とマルチモーダルな現実世界の痕跡を共同で収集することの難しさにより、効果的なパーソナライゼーションは依然として厳しいデータ制約によって制限されています。...
+【URL 】https://arxiv.org/abs/2604.04901v1
+----------------------------------------
+
+📂 CATEGORY: ASTRO-PH
+【題名】高速無線バースト分散測定 - タイミング相互相関: バイアス自己校正と原始非ガウス制約
+【要約】高速ラジオ バースト (FRB) は、インフレーション中に生成された非ガウス性に関する化石情報を伝えます。この原始信号は、スケール依存のバイアス補正 $\propto f_\mathrm{NL}\,H_0^2/k^2$ が支配的な最大スケールで最もアクセスしやすくなりますが、系統的な効果も最も強くなります。...
+【URL 】https://arxiv.org/abs/2604.04897v1
+----------------------------------------
+【題名】電弱スケールと$Z_4$対称性に近い軽いニュートリノ、暗黒物質、レプトジェネシス
+【要約】タイプIシーソーシナリオの$Z_4$対称性を考慮すると、ニュートリノ振動データに基づいて、$3σ$信頼水準以内で軽ニュートリノ、混合および$CP$違反位相の質量二乗差を得ることができます。これは、許可された Yukawa co の 3 つの独立した複素パラメータだけで可能です。...
+【URL 】https://arxiv.org/abs/2604.04886v1
+----------------------------------------
+【題名】ザマンシン衝突イベント: 地球とその先の環境反応と生物学的つながりへの潜在的な影響
+【要約】少なくとも 1 つの大天体 (直径 > 1.1 km) の超高速クレーター現象が、中期更新世移行期の約 0.8 ～ 0.90 Ma (カザフスタンのザマンシン) に発生しました。高解像度の地形解析を使用して、ザマンシン構造の寸法の不確実性を低減するように設計された解析...
+【URL 】https://arxiv.org/abs/2604.04884v1
+----------------------------------------
+
+📂 CATEGORY: MATH
+【題名】毛細管現象による球内の最小表面のトポロジー
+【要約】$\mathbb{S}^n$ に埋め込まれた最小および一定の平均曲率曲面と、毛細管超曲面による滑らかな補間によって結合された 1 相自由境界の一般的な構成を示します。このフレームワークは、既知のファミリをすべて復元し、豊かな表現力を持つ球内に新しい最小サーフェスを生成します。...
+【URL 】https://arxiv.org/abs/2604.04928v1
+----------------------------------------
+【題名】一様有界コチェーン拡張と一様ポアンカレ不等式
+【要約】この論文では、リプシッツドメインの差分形式に対する新しいグローバル有界コチェーン拡張演算子を構築します。 Hiptmair、Li、Zou の古典的な普遍的拡張に基づいて構築された私たちの構築は、自然な $HΛ^k(Ω)$ se の外微分による大域的可換性を復元します。...
+【URL 】https://arxiv.org/abs/2604.04927v1
+----------------------------------------
+【題名】信号時論理による強化学習の層化
+【要約】この論文では、信号時相論理 (STL) のための層別ベースのセマンティクスを開発します。このセマンティクスでは、各アトミック述語が層化空間内のメンバーシップ テストとして解釈されます。この視点は、層化理論と STL の間の新しい対応原理を明らかにし、ほとんどの STL が...
+【URL 】https://arxiv.org/abs/2604.04923v1
+----------------------------------------
